@@ -1,0 +1,24 @@
+# Vitor Hugo
+
+Full-stack developer from Ponta Grossa, Brazil. I build web products end to end with Node.js, React and TypeScript, and I put AI to work inside them: agents, RAG and MCP.
+
+## What I'm building
+
+- **Conveo**: a CRM for teams that sell over WhatsApp, with an AI agent that uses RAG, memory and tools. I'm the founder and CTO, and I designed and built it from scratch.
+- **Íris**: marketing reports written by an agent that reads the ad and analytics accounts and explains what changed. In progress.
+
+## Open source
+
+| Repository | What it is |
+| --- | --- |
+| [upload-server](https://github.com/vHugo00/upload-server) | Image upload API that streams files to Cloudflare R2. Fastify, Drizzle and Zod. |
+| [upload-server-web](https://github.com/vHugo00/upload-server-web) | React upload widget that compresses images in the browser before sending them. |
+| [IaC-Pulumi-AWS](https://github.com/vHugo00/IaC-Pulumi-AWS) | AWS infrastructure with Pulumi, state in S3 and a GitHub Actions pipeline that previews every pull request. |
+
+## Writing
+
+I write on LinkedIn, in Portuguese, about what I measure in production. One example: how a query that took 957 ms came down to 9 ms.
+
+## Contact
+
+[vhugo.com.br](https://vhugo.com.br) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-163563241/)

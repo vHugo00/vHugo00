@@ -15,10 +15,6 @@ Full-stack developer from Ponta Grossa, Brazil. I build web products end to end 
 | [upload-server-web](https://github.com/vHugo00/upload-server-web) | React upload widget that compresses images in the browser before sending them. |
 | [IaC-Pulumi-AWS](https://github.com/vHugo00/IaC-Pulumi-AWS) | AWS infrastructure with Pulumi, state in S3 and a GitHub Actions pipeline that previews every pull request. |
 
-## Writing
-
-I write on LinkedIn, in Portuguese, about what I measure in production. One example: how a query that took 957 ms came down to 9 ms.
-
 ## Contact
 
 [vhugo.com.br](https://vhugo.com.br) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-163563241/)

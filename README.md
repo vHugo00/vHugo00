@@ -13,6 +13,7 @@ Full-stack developer from Ponta Grossa, Brazil. I build web products end to end 
 | --- | --- |
 | [upload-server](https://github.com/vHugo00/upload-server) | Image upload API that streams files to Cloudflare R2. Fastify, Drizzle and Zod. |
 | [upload-server-web](https://github.com/vHugo00/upload-server-web) | React upload widget that compresses images in the browser before sending them. |
+| [notifyme](https://github.com/vHugo00/notifyme) | Notification service where a worker sends scheduled e-mails from a RabbitMQ queue. NestJS, Prisma and PostgreSQL. |
 | [IaC-Pulumi-AWS](https://github.com/vHugo00/IaC-Pulumi-AWS) | AWS infrastructure with Pulumi, state in S3 and a GitHub Actions pipeline that previews every pull request. |
 
 ## Contact

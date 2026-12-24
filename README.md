@@ -11,6 +11,7 @@ Full-stack developer from Ponta Grossa, Brazil. I build web products end to end 
 
 | Repository | What it is |
 | --- | --- |
+| [meta-messaging-kit](https://github.com/vHugo00/meta-messaging-kit) | Reference for Meta's official messaging APIs: WhatsApp Cloud API, Instagram and Messenger. TypeScript core, Fastify and React examples, and a 17-chapter guide in Portuguese. |
 | [upload-server](https://github.com/vHugo00/upload-server) | Image upload API that streams files to Cloudflare R2. Fastify, Drizzle and Zod. |
 | [upload-server-web](https://github.com/vHugo00/upload-server-web) | React upload widget that compresses images in the browser before sending them. |
 | [notifyme](https://github.com/vHugo00/notifyme) | Notification service where a worker sends scheduled e-mails from a RabbitMQ queue. NestJS, Prisma and PostgreSQL. |
